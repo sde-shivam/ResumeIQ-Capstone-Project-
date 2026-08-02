@@ -1,5 +1,5 @@
 # AI Resume Analyzer & ATS Optimizer
- Spring Boot + React + Gemini AI + JWT.
+ Spring Boot + React + Groq AI + JWT.
 
 ---
 
@@ -27,7 +27,7 @@ Frontend starts at: http://localhost:3000
 
 ## Tech Stack
 - Backend: Spring Boot 3.3.5, Spring Security, JWT, JPA
-- AI: Google Gemini 1.5 Flash (REST API)
+- AI: Groq AI (REST API)
 - Database: MySQL 8
 - PDF: Apache PDFBox 3.0 (extract), iText 5 (generate report)
 - Frontend: React 18, Vite, React Router v6, Recharts, React Dropzone
@@ -35,7 +35,7 @@ Frontend starts at: http://localhost:3000
 ## Features
 - JWT Authentication (Register / Login)
 - Resume Upload (PDF & DOCX)
-- AI-Powered ATS Analysis via Gemini
+- AI-Powered ATS Analysis via Groq
 - ATS Score with animated ring
 - Matched & Missing Keywords
 - Strong Points & Weak Points
